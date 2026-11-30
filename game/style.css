@@ -1,0 +1,36 @@
+/* Lullock: the page is only a frame for the canvas. Everything the player
+   sees is drawn on it, so the palette lives in src/config.js, not here. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0d1a;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: pointer;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.fallback {
+  color: #e8e2d0;
+  font: 16px/1.6 Georgia, serif;
+  text-align: center;
+  padding: 4rem 2rem;
+}
